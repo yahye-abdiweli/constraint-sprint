@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Constraint sprint</title>
 <meta name="claude:search" content="A timed drill, in the style of Zetamac, for memorising the 15 budget and market constraints from an intermediate macroeconomics course. Pick the correct equation, name a constraint from its equation, or recall it on paper against the clock. Plain white page with a large countdown and keyboard shortcuts 1 to 4.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=STIX+Two+Text:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1115);--ink:light-dark(#111,#eceef2);--mut:light-dark(#666,#9aa0aa);--line:light-dark(#ddd,#2a2e36);--acc:light-dark(#1f5fd6,#6ea2ff);--ok:light-dark(#0a8a4a,#3ccf86);--bad:light-dark(#c8282e,#ff6b6b);--card:light-dark(#f6f7f9,#171a20)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -53,7 +54,7 @@ legend{font-weight:600;padding:0 6px}
 <fieldset><legend>Topics</legend><div class="row" id="topics"></div></fieldset>
 <button id="start">Start</button>
 <div class="best" id="best"></div>
-<p class="note">⚠ marks constraints shown as images on the slides; the form used is the standard Williamson one. Check those against the page cited. Wrong answers cost nothing but show the right form for a moment.</p>
+<p class="note">⚠ marks constraints shown as images on the slides; the form used is the standard Williamson one. Check those against the page cited. Wrong answers cost nothing but show the right form for a moment. More drills: <a href="https://yahye-abdiweli.github.io/macro-sprint/" style="color:#ffd54a">Macro sprint</a>.</p>
 </section>
 
 <style>
@@ -95,6 +96,24 @@ legend{font-weight:600;padding:0 6px}
 <div class="miss" id="miss"></div>
 <div class="again"><button id="again">Again (Enter)</button><button id="menu">Change settings</button></div>
 </section>
+<style>
+:root,:root[data-theme]{color-scheme:dark;--bg:#24432f;--ink:#f3f0e6;--mut:#c9d3c4;--line:rgba(243,240,230,.45);--acc:#ffd54a;--ok:#a8f0a0;--bad:#ff9d8a;--card:rgba(255,255,255,.05)}
+body{font-family:"Patrick Hand",cursive;font-size:20px;background:#5a3b22;padding:12px}
+main{background:#24432f;border:10px solid #7a5230;border-radius:6px;box-shadow:inset 0 0 60px rgba(0,0,0,.35);min-height:calc(100vh - 24px)}
+h1{font:400 clamp(40px,8vw,62px)/1 "Patrick Hand",cursive;color:#fff}
+h1::after{content:"";display:block;height:3px;width:70%;background:#ffd54a;opacity:.85;margin-top:6px;border-radius:2px;transform:rotate(-1deg)}
+.sub{font-size:18px}
+.bar{font-size:22px;border-bottom:2px dashed var(--line)}
+#setup fieldset{border:2px dashed var(--line);border-radius:14px}
+.row label,button{border:2px solid var(--line);border-radius:14px;background:transparent;font-size:19px}
+.row input{accent-color:#ffd54a}
+#start{background:#ffd54a;color:#24432f;border-color:#ffd54a;font-size:24px}
+.q{font-size:clamp(24px,4vw,30px)}
+.eq{font-family:"STIX Two Text",serif;color:#fff}
+.k{border:2px solid #ffd54a;color:#ffd54a;border-radius:50%;font-family:"Patrick Hand",cursive;font-size:17px}
+.opts button:hover{background:rgba(255,213,74,.1)}
+.reveal{border:2px dashed var(--line)}
+</style>
 </main>
 
 <script>
